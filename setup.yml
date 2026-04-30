@@ -1,0 +1,10 @@
+---
+- name: Basic Server Setup
+  hosts: local
+  become: yes # use privilege escalation(sudo)
+  tasks:
+    - name: Create a text file
+      file:
+         path: ./ise.txt
+         state: touch
+
